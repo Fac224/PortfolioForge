@@ -1,0 +1,67 @@
+export default function ContactSection() {
+  const contactMethods = [
+    {
+      icon: 'fas fa-envelope',
+      title: 'Email',
+      description: 'your.email@domain.com',
+      buttonText: 'Send Email',
+      link: 'mailto:your.email@domain.com',
+      delay: 0
+    },
+    {
+      icon: 'fab fa-linkedin',
+      title: 'LinkedIn',
+      description: 'Connect with me professionally',
+      buttonText: 'View Profile',
+      link: 'https://www.linkedin.com/in/yourprofile/',
+      delay: 100
+    },
+    {
+      icon: 'fas fa-calendar',
+      title: 'Schedule',
+      description: 'Book a consultation call',
+      buttonText: 'Book Call',
+      link: 'https://calendly.com/your-calendar',
+      delay: 200
+    }
+  ];
+
+  return (
+    <section className="section" id="contact">
+      <div className="container mx-auto px-4">
+        <div className="flex justify-center">
+          <div className="text-center">
+            <div className="section-title">
+              <h4 className="title-line text-uppercase mb-4 pb-4 text-2xl font-bold">Get In Touch</h4>
+              <p className="text-muted mx-auto mb-0 max-w-2xl">Let's discuss how we can work together</p>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-8 mt-12">
+          {contactMethods.map((method, index) => (
+            <div key={index} className="col-span-1 mt-4 pt-2">
+              <div data-aos="fade-up" data-aos-duration="500" data-aos-delay={method.delay}>
+                <div className="contact-item">
+                  <div className="icon">
+                    <i className={method.icon}></i>
+                  </div>
+                  <h6 className="font-semibold mb-3 text-lg">{method.title}</h6>
+                  <p className="text-muted mb-0">{method.description}</p>
+                  <a 
+                    href={method.link} 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="btn-primary mt-3"
+                  >
+                    {method.buttonText}
+                  </a>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

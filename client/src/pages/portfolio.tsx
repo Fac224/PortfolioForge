@@ -1,0 +1,79 @@
+import { useEffect } from 'react';
+import Navigation from '../components/Navigation';
+import HeroSection from '../components/HeroSection';
+import AboutSection from '../components/AboutSection';
+import SkillsSection from '../components/SkillsSection';
+import ServicesSection from '../components/ServicesSection';
+import ContactSection from '../components/ContactSection';
+import ResumeSection from '../components/ResumeSection';
+
+export default function Portfolio() {
+  useEffect(() => {
+    // Initialize AOS animations
+    if (typeof window !== 'undefined' && window.AOS) {
+      window.AOS.init({
+        duration: 1000,
+        once: false,
+        mirror: true
+      });
+    }
+
+    // Smooth scrolling for navigation links
+    const handleNavClick = (e: Event) => {
+      const target = e.target as HTMLAnchorElement;
+      if (target.getAttribute('href')?.startsWith('#')) {
+        e.preventDefault();
+        const section = document.querySelector(target.getAttribute('href')!);
+        if (section) {
+          section.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      }
+    };
+
+    document.addEventListener('click', handleNavClick);
+
+    // Update active navigation item on scroll
+    const handleScroll = () => {
+      let current = '';
+      const sections = document.querySelectorAll('section[id]');
+      
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        const sectionHeight = section.offsetHeight;
+        
+        if (sectionTop <= 100 && sectionTop + sectionHeight > 100) {
+          current = section.getAttribute('id') || '';
+        }
+      });
+
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active');
+        }
+      });
+    };
+
+    window.addEventListener('scroll', handleScroll);
+
+    return () => {
+      document.removeEventListener('click', handleNavClick);
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, []);
+
+  return (
+    <div className="min-h-screen">
+      <Navigation />
+      <HeroSection />
+      <AboutSection />
+      <SkillsSection />
+      <ServicesSection />
+      <ContactSection />
+      <ResumeSection />
+    </div>
+  );
+}
