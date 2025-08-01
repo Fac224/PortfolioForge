@@ -3,9 +3,9 @@ export default function ContactSection() {
     {
       icon: 'fas fa-envelope',
       title: 'Email',
-      description: 'your.email@domain.com',
+      description: 'felix.chong@pursuit.org',
       buttonText: 'Send Email',
-      link: 'mailto:your.email@domain.com',
+      link: 'mailto:felix.chong@pursuit.org',
       delay: 0
     },
     {
