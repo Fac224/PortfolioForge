@@ -17,7 +17,7 @@ export default function ResumeSection() {
               <div className="contact-item">
                 <div className="project-image mb-4">
                   <img 
-                    src="/attached_assets/Screenshot 2025-08-01 at 6.52.14 PM_1754088747928.png" 
+                    src="/attached_assets/Screenshot 2025-07-31 at 7.21.01 PM_1754088683278.png" 
                     alt="First Needs and Support Dashboard" 
                     className="w-full h-48 object-cover rounded-lg"
                   />
