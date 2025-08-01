@@ -13,15 +13,15 @@ export default function ContactSection() {
       title: 'LinkedIn',
       description: 'Connect with me professionally',
       buttonText: 'View Profile',
-      link: 'https://www.linkedin.com/in/yourprofile/',
+      link: 'https://www.linkedin.com/in/felix-chong-469b04362/',
       delay: 100
     },
     {
-      icon: 'fas fa-calendar',
-      title: 'Schedule',
-      description: 'Book a consultation call',
-      buttonText: 'Book Call',
-      link: 'https://calendly.com/your-calendar',
+      icon: 'fas fa-map-marker-alt',
+      title: 'Location',
+      description: 'New York, NY, United States',
+      buttonText: 'View on Google Map',
+      link: 'https://www.google.com/maps/place/New+York,+NY,+USA/',
       delay: 200
     }
   ];
