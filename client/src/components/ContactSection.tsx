@@ -61,6 +61,64 @@ export default function ContactSection() {
             </div>
           ))}
         </div>
+
+        {/* Contact Form */}
+        <div className="flex justify-center mt-16">
+          <div className="w-full max-w-4xl">
+            <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="300">
+              <div className="contact-form bg-white p-8 rounded-lg shadow-lg">
+                <form>
+                  <div className="grid lg:grid-cols-2 gap-6 mb-6">
+                    <div>
+                      <input
+                        type="text"
+                        name="name"
+                        placeholder="Name"
+                        className="w-full p-4 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 transition-all duration-300"
+                        required
+                      />
+                    </div>
+                    <div>
+                      <input
+                        type="email"
+                        name="email"
+                        placeholder="Email"
+                        className="w-full p-4 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 transition-all duration-300"
+                        required
+                      />
+                    </div>
+                  </div>
+                  <div className="mb-6">
+                    <input
+                      type="text"
+                      name="subject"
+                      placeholder="Subject"
+                      className="w-full p-4 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 transition-all duration-300"
+                      required
+                    />
+                  </div>
+                  <div className="mb-6">
+                    <textarea
+                      name="message"
+                      placeholder="Message"
+                      rows="6"
+                      className="w-full p-4 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 transition-all duration-300 resize-vertical"
+                      required
+                    ></textarea>
+                  </div>
+                  <div className="text-center">
+                    <button
+                      type="submit"
+                      className="btn-primary px-8 py-3"
+                    >
+                      Send Message
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
