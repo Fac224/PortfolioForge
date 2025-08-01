@@ -1,7 +1,9 @@
-// Using placeholder images for now - will replace with proper assets
-const firstNeedsImage = "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=300&fit=crop";
-const easyParkImage = "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop";
-const eyeViewImage = "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=300&fit=crop";
+import projectsImage from "@assets/projects-showcase.png";
+
+// Using the actual project showcase image for all three projects
+const firstNeedsImage = projectsImage;
+const easyParkImage = projectsImage;
+const eyeViewImage = projectsImage;
 
 export default function ResumeSection() {
   return (
