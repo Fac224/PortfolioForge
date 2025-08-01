@@ -1,5 +1,5 @@
-// Using the actual project showcase image from public directory
-const firstNeedsImage = "/images/projects-showcase.png";
+// Using the actual project images from public directory
+const firstNeedsImage = "/images/first-needs-project.png";
 const easyParkImage = "/images/projects-showcase.png";
 const eyeViewImage = "/images/projects-showcase.png";
 
