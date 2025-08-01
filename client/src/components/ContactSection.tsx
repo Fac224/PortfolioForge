@@ -32,8 +32,8 @@ export default function ContactSection() {
         <div className="flex justify-center">
           <div className="text-center">
             <div className="section-title">
-              <h4 className="title-line text-uppercase mb-4 pb-4 text-2xl font-bold">Get In Touch</h4>
-              <p className="text-muted mx-auto mb-0 max-w-2xl">Let's discuss how we can work together</p>
+              <h4 className="title-line text-uppercase mb-4 pb-4 text-2xl font-bold">Contact Me</h4>
+              <p className="text-muted mx-auto mb-0 max-w-2xl">If you have any questions, feel free to contact me.</p>
             </div>
           </div>
         </div>
