@@ -1,9 +1,7 @@
-import projectsImage from "@assets/projects-showcase.png";
-
-// Using the actual project showcase image for all three projects
-const firstNeedsImage = projectsImage;
-const easyParkImage = projectsImage;
-const eyeViewImage = projectsImage;
+// Using the actual project showcase image from public directory
+const firstNeedsImage = "/images/projects-showcase.png";
+const easyParkImage = "/images/projects-showcase.png";
+const eyeViewImage = "/images/projects-showcase.png";
 
 export default function ResumeSection() {
   return (
