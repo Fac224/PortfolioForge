@@ -19,27 +19,27 @@ export default function AboutSection() {
         if (charIndex < currentRole.length) {
           setDisplayText(currentRole.substring(0, charIndex + 1));
           setCharIndex(charIndex + 1);
-          timeout = setTimeout(type, 100);
+          timeout = setTimeout(type, 75);
         } else {
           // Finished typing, wait then start deleting
-          timeout = setTimeout(() => setIsDeleting(true), 2000);
+          timeout = setTimeout(() => setIsDeleting(true), 1500);
         }
       } else {
         // Deleting
         if (charIndex > 0) {
           setDisplayText(currentRole.substring(0, charIndex - 1));
           setCharIndex(charIndex - 1);
-          timeout = setTimeout(type, 50);
+          timeout = setTimeout(type, 30);
         } else {
           // Finished deleting, move to next role
           setIsDeleting(false);
           setRoleIndex((roleIndex + 1) % roles.length);
-          timeout = setTimeout(type, 500);
+          timeout = setTimeout(type, 300);
         }
       }
     };
 
-    timeout = setTimeout(type, 100);
+    timeout = setTimeout(type, 75);
     return () => clearTimeout(timeout);
   }, [roleIndex, charIndex, isDeleting]);
 
