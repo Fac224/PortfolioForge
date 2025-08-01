@@ -26,8 +26,8 @@ export default function ServicesSection() {
         <div className="flex justify-center">
           <div className="text-center">
             <div className="section-title">
-              <h4 className="title-line text-uppercase mb-4 pb-4 text-2xl font-bold">Services</h4>
-              <p className="text-muted mx-auto mb-0 max-w-2xl">What I can help you with</p>
+              <h4 className="title-line text-uppercase mb-4 pb-4 text-2xl font-bold">What Do I Offer?</h4>
+              <p className="text-muted mx-auto mb-0 max-w-2xl">I have experience across the project life cycle, from troubleshooting through iterations to crafting focused solutions for real-world challenges.</p>
             </div>
           </div>
         </div>
