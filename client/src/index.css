@@ -13,7 +13,7 @@
   --card-foreground: hsl(20, 14.3%, 4.1%);
   --border: hsl(20, 5.9%, 90%);
   --input: hsl(20, 5.9%, 90%);
-  --primary: hsl(32, 95%, 60%);
+  --primary: hsl(207, 90%, 54%);
   --primary-foreground: hsl(211, 100%, 99%);
   --secondary: hsl(60, 4.8%, 95.9%);
   --secondary-foreground: hsl(24, 9.8%, 10%);
@@ -36,7 +36,7 @@
   --card-foreground: hsl(0, 0%, 98%);
   --border: hsl(240, 3.7%, 15.9%);
   --input: hsl(240, 3.7%, 15.9%);
-  --primary: hsl(32, 95%, 60%);
+  --primary: hsl(207, 90%, 54%);
   --primary-foreground: hsl(211, 100%, 99%);
   --secondary: hsl(240, 3.7%, 15.9%);
   --secondary-foreground: hsl(0, 0%, 98%);
@@ -95,7 +95,7 @@
 }
 
 .nav-link:hover {
-  color: hsl(32, 95%, 60%) !important;
+  color: hsl(207, 90%, 54%) !important;
 }
 
 .nav-link::after {
@@ -105,7 +105,7 @@
   height: 2px;
   bottom: -2px;
   left: 50%;
-  background-color: hsl(32, 95%, 60%);
+  background-color: hsl(207, 90%, 54%);
   transition: all 0.3s ease;
 }
 
@@ -129,7 +129,7 @@
 }
 
 .social-icon a:hover {
-  color: hsl(32, 95%, 60%);
+  color: hsl(207, 90%, 54%);
   transform: translateY(-2px);
 }
 
@@ -174,7 +174,7 @@
 }
 
 .title-heading img:hover {
-  border-color: hsl(32, 95%, 60%);
+  border-color: hsl(207, 90%, 54%);
   transform: scale(1.05);
 }
 
@@ -193,8 +193,8 @@
 }
 
 .btn-primary {
-  background: hsl(32, 95%, 60%);
-  border: 2px solid hsl(32, 95%, 60%);
+  background: hsl(207, 90%, 54%);
+  border: 2px solid hsl(207, 90%, 54%);
   padding: 12px 30px;
   font-weight: 500;
   border-radius: 50px;
@@ -208,10 +208,10 @@
 
 .btn-primary:hover {
   background: transparent;
-  border-color: hsl(32, 95%, 60%);
-  color: hsl(32, 95%, 60%);
+  border-color: hsl(207, 90%, 54%);
+  color: hsl(207, 90%, 54%);
   transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(255,165,0,0.3);
+  box-shadow: 0 5px 15px rgba(0,123,255,0.3);
   text-decoration: none;
 }
 
@@ -273,7 +273,7 @@
 }
 
 .element {
-  color: hsl(32, 95%, 60%);
+  color: hsl(207, 90%, 54%);
   font-weight: 600;
 }
 
@@ -295,13 +295,13 @@
 .interests-desc:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-  border-color: hsl(32, 95%, 60%);
+  border-color: hsl(207, 90%, 54%);
 }
 
 .hobbies .icon {
   width: 50px;
   height: 50px;
-  background: hsl(32, 95%, 60%);
+  background: hsl(207, 90%, 54%);
   color: white;
   display: flex;
   align-items: center;
@@ -323,7 +323,7 @@
   transform: translateX(-50%);
   width: 60px;
   height: 3px;
-  background: hsl(32, 95%, 60%);
+  background: hsl(207, 90%, 54%);
 }
 
 /* Contact Section */
@@ -345,7 +345,7 @@
 .contact-item .icon {
   width: 70px;
   height: 70px;
-  background: linear-gradient(45deg, hsl(32, 95%, 60%), hsl(32, 95%, 50%));
+  background: linear-gradient(45deg, hsl(207, 90%, 54%), hsl(207, 90%, 44%));
   color: white;
   display: flex;
   align-items: center;
@@ -385,7 +385,7 @@
 .pb-3 { padding-bottom: 1rem; }
 .bg-light { background-color: hsl(60, 4.8%, 95.9%) !important; }
 .text-muted { color: hsl(25, 5.3%, 44.7%) !important; }
-.text-primary { color: hsl(32, 95%, 60%) !important; }
+.text-primary { color: hsl(207, 90%, 54%) !important; }
 .text-white { color: white !important; }
 .rounded-circle { border-radius: 50% !important; }
 .img-fluid { max-width: 100%; height: auto; }
