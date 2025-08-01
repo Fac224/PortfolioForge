@@ -1,13 +1,13 @@
 export default function SkillsSection() {
   const skills = [
-    { icon: 'fas fa-code', title: 'Development', delay: 10 },
-    { icon: 'fas fa-chart-line', title: 'Analytics', delay: 100 },
-    { icon: 'fas fa-lightbulb', title: 'Innovation', delay: 200 },
-    { icon: 'fas fa-users', title: 'Leadership', delay: 300 },
-    { icon: 'fas fa-cogs', title: 'Architecture', delay: 400 },
-    { icon: 'fas fa-rocket', title: 'Strategy', delay: 500 },
-    { icon: 'fas fa-database', title: 'Data Science', delay: 600 },
-    { icon: 'fas fa-mobile-alt', title: 'Mobile Dev', delay: 700 },
+    { icon: 'fas fa-code', title: 'Developing', delay: 10 },
+    { icon: 'fas fa-dumbbell', title: 'Fitness', delay: 100 },
+    { icon: 'fas fa-music', title: 'Music', delay: 200 },
+    { icon: 'fas fa-futbol', title: 'Football', delay: 300 },
+    { icon: 'fas fa-utensils', title: 'Cooking', delay: 400 },
+    { icon: 'fas fa-chess', title: 'Chess', delay: 500 },
+    { icon: 'fas fa-gamepad', title: 'Video Games', delay: 600 },
+    { icon: 'fas fa-plane', title: 'Travelling', delay: 700 },
   ];
 
   return (
@@ -15,8 +15,8 @@ export default function SkillsSection() {
       <div className="flex justify-center">
         <div className="text-center">
           <div className="section-title">
-            <h4 className="title-line text-uppercase mb-4 pb-4 text-2xl font-bold">Skills & Interests</h4>
-            <p className="text-muted mx-auto mb-0 max-w-2xl">My technical skills and interests span across various domains of technology and innovation.</p>
+            <h4 className="title-line text-uppercase mb-4 pb-4 text-2xl font-bold">Hobbies & Interests</h4>
+            <p className="text-muted mx-auto mb-0 max-w-2xl">My hobbies vary a lot depending on the season. Overall, I love creating and working on new projects, travelling, fitness and more.</p>
           </div>
         </div>
       </div>
