@@ -17,7 +17,7 @@ export default function ResumeSection() {
               <div className="contact-item">
                 <div className="project-image mb-4">
                   <img 
-                    src="/attached_assets/Screenshot 2025-07-31 at 7.21.01 PM_1754089029824.png" 
+                    src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?ixlib=rb-4.0.3&w=400&h=200&fit=crop" 
                     alt="First Needs and Support Dashboard" 
                     className="w-full h-48 object-cover rounded-lg"
                   />
@@ -29,7 +29,6 @@ export default function ResumeSection() {
                   <span className="px-2 py-1 bg-green-100 text-green-800 text-xs rounded">Node.js</span>
                   <span className="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded">AI Integration</span>
                 </div>
-                <a href="#" className="btn-primary">View Project</a>
               </div>
             </div>
           </div>
@@ -39,7 +38,7 @@ export default function ResumeSection() {
               <div className="contact-item">
                 <div className="project-image mb-4">
                   <img 
-                    src="/attached_assets/Screenshot 2025-07-31 at 7.23.40 PM_1754089068562.png" 
+                    src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&w=400&h=200&fit=crop" 
                     alt="EasyPark Platform" 
                     className="w-full h-48 object-cover rounded-lg"
                   />
@@ -51,7 +50,6 @@ export default function ResumeSection() {
                   <span className="px-2 py-1 bg-yellow-100 text-yellow-800 text-xs rounded">Payment Integration</span>
                   <span className="px-2 py-1 bg-red-100 text-red-800 text-xs rounded">Geolocation</span>
                 </div>
-                <a href="#" className="btn-primary">View Project</a>
               </div>
             </div>
           </div>
@@ -61,7 +59,7 @@ export default function ResumeSection() {
               <div className="contact-item">
                 <div className="project-image mb-4">
                   <img 
-                    src="/attached_assets/Screenshot 2025-07-31 at 7.26.40 PM_1754089073076.png" 
+                    src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&w=400&h=200&fit=crop" 
                     alt="III Eye View Inventory System" 
                     className="w-full h-48 object-cover rounded-lg"
                   />
@@ -73,7 +71,6 @@ export default function ResumeSection() {
                   <span className="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded">Voice Control</span>
                   <span className="px-2 py-1 bg-green-100 text-green-800 text-xs rounded">AI Automation</span>
                 </div>
-                <a href="#" className="btn-primary">View Project</a>
               </div>
             </div>
           </div>
