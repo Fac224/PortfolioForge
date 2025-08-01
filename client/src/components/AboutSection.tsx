@@ -2,10 +2,11 @@ import { useEffect, useState } from 'react';
 
 export default function AboutSection() {
   const [displayText, setDisplayText] = useState('');
-  const roles = ['Full-Stack Developer', 'Product Manager', 'Problem Solver'];
   const [currentRole, setCurrentRole] = useState(0);
   const [currentChar, setCurrentChar] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
+  
+  const roles = ['Full-Stack Developer', 'Product Manager', 'Problem Solver'];
 
   useEffect(() => {
     const typeRole = () => {
@@ -35,7 +36,7 @@ export default function AboutSection() {
 
     const timer = setTimeout(typeRole, 1000);
     return () => clearTimeout(timer);
-  }, [currentRole, currentChar, isDeleting, roles]);
+  }, [currentRole, currentChar, isDeleting]);
 
   return (
     <section className="section pb-3" id="about">
