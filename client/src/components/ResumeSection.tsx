@@ -1,3 +1,7 @@
+import firstNeedsImage from "@assets/Screenshot 2025-07-31 at 7.21.01 PM_1754089029824.png";
+import easyParkImage from "@assets/Screenshot 2025-07-31 at 7.23.40 PM_1754089068562.png";
+import eyeViewImage from "@assets/Screenshot 2025-07-31 at 7.26.40 PM_1754089073076.png";
+
 export default function ResumeSection() {
   return (
     <section className="section bg-light" id="resume">
@@ -17,7 +21,7 @@ export default function ResumeSection() {
               <div className="contact-item">
                 <div className="project-image mb-4">
                   <img 
-                    src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?ixlib=rb-4.0.3&w=400&h=200&fit=crop" 
+                    src={firstNeedsImage} 
                     alt="First Needs and Support Dashboard" 
                     className="w-full h-48 object-cover rounded-lg"
                   />
@@ -38,7 +42,7 @@ export default function ResumeSection() {
               <div className="contact-item">
                 <div className="project-image mb-4">
                   <img 
-                    src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&w=400&h=200&fit=crop" 
+                    src={easyParkImage} 
                     alt="EasyPark Platform" 
                     className="w-full h-48 object-cover rounded-lg"
                   />
@@ -59,7 +63,7 @@ export default function ResumeSection() {
               <div className="contact-item">
                 <div className="project-image mb-4">
                   <img 
-                    src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&w=400&h=200&fit=crop" 
+                    src={eyeViewImage} 
                     alt="III Eye View Inventory System" 
                     className="w-full h-48 object-cover rounded-lg"
                   />
