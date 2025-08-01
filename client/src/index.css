@@ -337,6 +337,14 @@
   height: 100%;
 }
 
+.project-image img {
+  transition: all 0.3s ease;
+}
+
+.contact-item:hover .project-image img {
+  transform: scale(1.05);
+}
+
 .contact-item:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 30px rgba(0,0,0,0.15);

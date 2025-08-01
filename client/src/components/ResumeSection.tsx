@@ -11,16 +11,69 @@ export default function ResumeSection() {
           </div>
         </div>
 
-        <div className="flex justify-center mt-12">
-          <div className="lg:w-1/2 md:w-2/3 w-full">
-            <div data-aos="fade-up" data-aos-duration="500">
+        <div className="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-8 mt-12">
+          <div className="col-span-1 mt-4 pt-2">
+            <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="0">
               <div className="contact-item">
-                <div className="icon">
-                  <i className="fas fa-file-pdf"></i>
+                <div className="project-image mb-4">
+                  <img 
+                    src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?ixlib=rb-4.0.3&w=400&h=200&fit=crop" 
+                    alt="First Needs and Support Dashboard" 
+                    className="w-full h-48 object-cover rounded-lg"
+                  />
                 </div>
-                <h6 className="font-semibold mb-3 text-lg">Professional Resume</h6>
-                <p className="text-muted mb-0">Download my latest resume in PDF format</p>
-                <a href="#" className="btn-primary mt-3">Download Resume</a>
+                <h6 className="font-semibold mb-3 text-lg">First Needs & Support</h6>
+                <p className="text-muted mb-4">A comprehensive student support dashboard system designed to help identify and assist students with special needs on school bus routes. Features AI-powered verification and real-time monitoring.</p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  <span className="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded">React</span>
+                  <span className="px-2 py-1 bg-green-100 text-green-800 text-xs rounded">Node.js</span>
+                  <span className="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded">AI Integration</span>
+                </div>
+                <a href="#" className="btn-primary">View Project</a>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-span-1 mt-4 pt-2">
+            <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="100">
+              <div className="contact-item">
+                <div className="project-image mb-4">
+                  <img 
+                    src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&w=400&h=200&fit=crop" 
+                    alt="EasyPark Platform" 
+                    className="w-full h-48 object-cover rounded-lg"
+                  />
+                </div>
+                <h6 className="font-semibold mb-3 text-lg">EasyPark</h6>
+                <p className="text-muted mb-4">A convenient parking solution platform that allows users to find and rent parking spaces by the hour. Includes both driver and space owner functionalities with seamless booking experience.</p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  <span className="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded">React</span>
+                  <span className="px-2 py-1 bg-yellow-100 text-yellow-800 text-xs rounded">Payment Integration</span>
+                  <span className="px-2 py-1 bg-red-100 text-red-800 text-xs rounded">Geolocation</span>
+                </div>
+                <a href="#" className="btn-primary">View Project</a>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-span-1 mt-4 pt-2">
+            <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="200">
+              <div className="contact-item">
+                <div className="project-image mb-4">
+                  <img 
+                    src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&w=400&h=200&fit=crop" 
+                    alt="III Eye View Inventory System" 
+                    className="w-full h-48 object-cover rounded-lg"
+                  />
+                </div>
+                <h6 className="font-semibold mb-3 text-lg">III Eye View</h6>
+                <p className="text-muted mb-4">An intelligent inventory monitoring platform with real-time unified tracking, voice-controlled operations, and AI-powered reorder automation designed for luxury art collections and high-value assets.</p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  <span className="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded">Real-time</span>
+                  <span className="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded">Voice Control</span>
+                  <span className="px-2 py-1 bg-green-100 text-green-800 text-xs rounded">AI Automation</span>
+                </div>
+                <a href="#" className="btn-primary">View Project</a>
               </div>
             </div>
           </div>
