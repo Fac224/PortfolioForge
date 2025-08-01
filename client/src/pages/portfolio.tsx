@@ -72,8 +72,8 @@ export default function Portfolio() {
       <AboutSection />
       <SkillsSection />
       <ServicesSection />
-      <ContactSection />
       <ResumeSection />
+      <ContactSection />
     </div>
   );
 }
