@@ -59,9 +59,9 @@ export default function AboutSection() {
                 <span className="element"> {displayText}</span>
               </h6>
               <p className="text-muted justify-text">
-                Hi, I'm Felix Chong! I'm a passionate technologist with extensive experience spanning Software Development, Product Management, and Technical Leadership. My journey has been shaped by a deep passion for solving complex problems and building innovative solutions.
+                Hi, I'm Felix Chong! I'm a passionate AI builder with extensive experience at the intersection of ethical innovation and real-world impact. I specialize in developing human-centered tools that translate cutting-edge AI into meaningful, trustworthy experiences.
                 <br /><br />
-                I started my career as a software developer and have grown into leadership roles, managing cross-functional teams and delivering products that drive meaningful business results. My expertise includes full-stack development, system architecture, agile methodologies, and strategic product planning. Most importantly, I specialize in translating business requirements into technical solutions that create real value.
+                I started my career with Pursuit's AI-Native program, having deepened that mission—refining my technical fluency, growing through community, and collaborating on bold solutions to tough social challenges. My expertise includes AI-powered development, real-time data processing, strategic product planning, and scalable architecture while maintaining an exceptional user experience. I believe in building with care, clarity, and responsibility, aiming to translate business requirements into technical solutions that create real value.
               </p>
               <div className="mt-4 space-y-4">
                 <a href="https://calendly.com/your-calendar" className="btn-primary" target="_blank" rel="noopener noreferrer">Book time with me</a>
