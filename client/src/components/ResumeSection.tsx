@@ -1,6 +1,7 @@
-import firstNeedsImage from "@assets/Screenshot 2025-07-31 at 7.21.01 PM_1754089029824.png";
-import easyParkImage from "@assets/Screenshot 2025-07-31 at 7.23.40 PM_1754089068562.png";
-import eyeViewImage from "@assets/Screenshot 2025-07-31 at 7.26.40 PM_1754089073076.png";
+// Using placeholder images for now - will replace with proper assets
+const firstNeedsImage = "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=300&fit=crop";
+const easyParkImage = "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop";
+const eyeViewImage = "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=300&fit=crop";
 
 export default function ResumeSection() {
   return (
