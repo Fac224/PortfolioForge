@@ -1,7 +1,7 @@
 // Using the actual project images from public directory
 const firstNeedsImage = "/images/first-needs-project.png";
 const easyParkImage = "/images/easypark-project.png";
-const eyeViewImage = "/images/projects-showcase.png";
+const eyeViewImage = "/images/eyeview-project.png";
 
 export default function ResumeSection() {
   return (
