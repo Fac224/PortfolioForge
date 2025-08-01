@@ -6,7 +6,7 @@ export default function ResumeSection() {
           <div className="text-center">
             <div className="section-title">
               <h4 className="title-line text-uppercase mb-4 pb-4 text-2xl font-bold">My Work</h4>
-              <p className="text-muted mx-auto mb-0 max-w-2xl">I enjoy working on a variety of projects that emotionally connect. I know what's needed to make online products intuitive and visually engaging.</p>
+              <p className="text-muted mx-auto mb-0 max-w-2xl">I enjoy working on projects that emotionally connect. I know what's needed to make online products intuitive and visually engaging.</p>
             </div>
           </div>
         </div>
@@ -17,7 +17,7 @@ export default function ResumeSection() {
               <div className="contact-item">
                 <div className="project-image mb-4">
                   <img 
-                    src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?ixlib=rb-4.0.3&w=400&h=200&fit=crop" 
+                    src="/attached_assets/Screenshot 2025-07-31 at 7.21.01 PM_1754088683278.png" 
                     alt="First Needs and Support Dashboard" 
                     className="w-full h-48 object-cover rounded-lg"
                   />
