@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 
 export default function AboutSection() {
   const [displayText, setDisplayText] = useState('');
-  const roles = ['Full-Stack Developer', 'Product Manager', 'Problem Solver', 'Technical Leader'];
+  const roles = ['Full-Stack Developer', 'Product Manager', 'Problem Solver'];
   const [currentRole, setCurrentRole] = useState(0);
   const [currentChar, setCurrentChar] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);

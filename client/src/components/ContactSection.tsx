@@ -101,7 +101,7 @@ export default function ContactSection() {
                     <textarea
                       name="message"
                       placeholder="Message"
-                      rows="6"
+                      rows={6}
                       className="w-full p-4 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 transition-all duration-300 resize-vertical"
                       required
                     ></textarea>
