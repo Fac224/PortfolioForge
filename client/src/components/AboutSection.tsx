@@ -2,41 +2,46 @@ import { useEffect, useState } from 'react';
 
 export default function AboutSection() {
   const [displayText, setDisplayText] = useState('');
-  const [currentRole, setCurrentRole] = useState(0);
-  const [currentChar, setCurrentChar] = useState(0);
+  const [roleIndex, setRoleIndex] = useState(0);
+  const [charIndex, setCharIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
   
   const roles = ['Full-Stack Developer', 'Product Manager', 'Problem Solver'];
 
   useEffect(() => {
-    const typeRole = () => {
-      const role = roles[currentRole];
+    let timeout: NodeJS.Timeout;
+    
+    const type = () => {
+      const currentRole = roles[roleIndex];
       
-      if (isDeleting) {
-        setDisplayText(role.substring(0, currentChar - 1));
-        setCurrentChar(prev => prev - 1);
+      if (!isDeleting) {
+        // Typing
+        if (charIndex < currentRole.length) {
+          setDisplayText(currentRole.substring(0, charIndex + 1));
+          setCharIndex(charIndex + 1);
+          timeout = setTimeout(type, 100);
+        } else {
+          // Finished typing, wait then start deleting
+          timeout = setTimeout(() => setIsDeleting(true), 2000);
+        }
       } else {
-        setDisplayText(role.substring(0, currentChar + 1));
-        setCurrentChar(prev => prev + 1);
+        // Deleting
+        if (charIndex > 0) {
+          setDisplayText(currentRole.substring(0, charIndex - 1));
+          setCharIndex(charIndex - 1);
+          timeout = setTimeout(type, 50);
+        } else {
+          // Finished deleting, move to next role
+          setIsDeleting(false);
+          setRoleIndex((roleIndex + 1) % roles.length);
+          timeout = setTimeout(type, 500);
+        }
       }
-
-      let typeSpeed = isDeleting ? 50 : 100;
-
-      if (!isDeleting && currentChar === role.length) {
-        typeSpeed = 2000;
-        setIsDeleting(true);
-      } else if (isDeleting && currentChar === 0) {
-        setIsDeleting(false);
-        setCurrentRole((prev) => (prev + 1) % roles.length);
-        typeSpeed = 500;
-      }
-
-      setTimeout(typeRole, typeSpeed);
     };
 
-    const timer = setTimeout(typeRole, 1000);
-    return () => clearTimeout(timer);
-  }, [currentRole, currentChar, isDeleting]);
+    timeout = setTimeout(type, 100);
+    return () => clearTimeout(timeout);
+  }, [roleIndex, charIndex, isDeleting]);
 
   return (
     <section className="section pb-3" id="about">
