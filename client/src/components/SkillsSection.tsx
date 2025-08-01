@@ -4,7 +4,7 @@ export default function SkillsSection() {
     { icon: 'fas fa-dumbbell', title: 'Fitness', delay: 100 },
     { icon: 'fas fa-music', title: 'Music', delay: 200 },
     { icon: 'fas fa-futbol', title: 'Football', delay: 300 },
-    { icon: 'fas fa-utensils', title: 'Cooking', delay: 400 },
+    { icon: 'fas fa-apple-alt', title: 'Nutrition', delay: 400 },
     { icon: 'fas fa-chess', title: 'Chess', delay: 500 },
     { icon: 'fas fa-gamepad', title: 'Video Games', delay: 600 },
     { icon: 'fas fa-plane', title: 'Travelling', delay: 700 },
