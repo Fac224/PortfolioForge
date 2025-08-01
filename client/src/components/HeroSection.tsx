@@ -17,11 +17,11 @@ export default function HeroSection() {
                 <img 
                   src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=300&h=300&fit=crop&crop=face" 
                   className="img-fluid rounded-circle mx-auto" 
-                  alt="Your Professional Photo"
+                  alt="Felix Chong Professional Photo"
                 />
               </div>
               <div data-aos="fade-up" data-aos-duration="1100" data-aos-delay="700">
-                <h1 className="heading text-white mt-3">Your Name</h1>
+                <h1 className="heading text-white mt-3">Felix Chong</h1>
               </div>
               <div data-aos="fade-up" data-aos-duration="2500" data-aos-delay="700">
                 <h6 className="sub-title text-white">

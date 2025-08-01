@@ -10,8 +10,8 @@ import ResumeSection from '../components/ResumeSection';
 export default function Portfolio() {
   useEffect(() => {
     // Initialize AOS animations
-    if (typeof window !== 'undefined' && window.AOS) {
-      window.AOS.init({
+    if (typeof window !== 'undefined' && (window as any).AOS) {
+      (window as any).AOS.init({
         duration: 1000,
         once: false,
         mirror: true
@@ -42,7 +42,7 @@ export default function Portfolio() {
       
       sections.forEach(section => {
         const sectionTop = section.getBoundingClientRect().top;
-        const sectionHeight = section.offsetHeight;
+        const sectionHeight = (section as HTMLElement).offsetHeight;
         
         if (sectionTop <= 100 && sectionTop + sectionHeight > 100) {
           current = section.getAttribute('id') || '';

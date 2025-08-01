@@ -20,7 +20,7 @@ export default function Navigation() {
           <a className="navbar-brand" href="#home">
             <img 
               src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?ixlib=rb-4.0.3&w=200&h=50&fit=crop" 
-              alt="Your Logo" 
+              alt="Felix Chong Logo" 
               className="img-fluid"
             />
           </a>
