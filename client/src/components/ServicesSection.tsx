@@ -21,7 +21,7 @@ export default function ServicesSection() {
   ];
 
   return (
-    <section className="section bg-light" id="services">
+    <section className="section bg-light mt-20" id="services">
       <div className="container mx-auto px-4">
         <div className="flex justify-center">
           <div className="text-center">
