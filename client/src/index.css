@@ -452,7 +452,7 @@
 }
 
 .shape-group {
-  animation: morphAndFloat 6s ease-in-out infinite;
+  animation: morphAndFloat 8s ease-in-out infinite;
   transform-origin: center center;
 }
 
@@ -533,11 +533,12 @@
 
 /* Footer Typography */
 .footer-title {
-  font-size: 3rem;
-  font-weight: 700;
-  letter-spacing: -0.025em;
+  font-size: 4rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
   margin-bottom: 1.5rem;
-  text-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  text-shadow: none;
+  font-family: 'Poppins', sans-serif;
 }
 
 .footer-subtitle {
