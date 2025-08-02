@@ -452,7 +452,7 @@
 }
 
 .shape-group {
-  animation: morphAndFloat 8s ease-in-out infinite;
+  animation: morphAndFloat 12s ease-in-out infinite;
   transform-origin: center center;
 }
 
@@ -461,23 +461,31 @@
 }
 
 .shape-group-2 {
-  animation-delay: -1s;
+  animation-delay: -1.5s;
 }
 
 .shape-group-3 {
-  animation-delay: -2s;
-}
-
-.shape-group-4 {
   animation-delay: -3s;
 }
 
+.shape-group-4 {
+  animation-delay: -4.5s;
+}
+
 .shape-group-5 {
-  animation-delay: -4s;
+  animation-delay: -6s;
 }
 
 .shape-group-6 {
-  animation-delay: -5s;
+  animation-delay: -7.5s;
+}
+
+.shape-group-7 {
+  animation-delay: -9s;
+}
+
+.shape-group-8 {
+  animation-delay: -10.5s;
 }
 
 @keyframes morphAndFloat {
@@ -533,7 +541,7 @@
 
 /* Footer Typography */
 .footer-title {
-  font-size: 4rem;
+  font-size: 3.5rem;
   font-weight: 400;
   letter-spacing: 0.05em;
   margin-bottom: 1.5rem;
