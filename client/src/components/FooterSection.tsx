@@ -4,30 +4,49 @@ export default function FooterSection() {
       {/* Animated Geometric Lines */}
       <div className="geometric-lines absolute inset-0">
         <svg className="geometric-svg" width="100%" height="100%">
-          <g className="line-group line-group-1">
-            <line x1="20%" y1="80%" x2="40%" y2="20%" stroke="rgba(255,255,255,0.1)" strokeWidth="1"/>
-            <circle cx="20%" cy="80%" r="3" fill="rgba(255,255,255,0.2)"/>
-            <circle cx="40%" cy="20%" r="2" fill="rgba(255,255,255,0.15)"/>
+          {/* L-Shape 1 */}
+          <g className="shape-group shape-group-1">
+            <path d="M 15% 70% L 25% 70% L 25% 50%" stroke="rgba(255,255,255,0.12)" strokeWidth="1" fill="none"/>
+            <circle cx="15%" cy="70%" r="2" fill="rgba(255,255,255,0.2)"/>
+            <circle cx="25%" cy="50%" r="1.5" fill="rgba(255,255,255,0.15)"/>
           </g>
-          <g className="line-group line-group-2">
-            <line x1="70%" y1="15%" x2="85%" y2="75%" stroke="rgba(255,255,255,0.08)" strokeWidth="1"/>
-            <circle cx="70%" cy="15%" r="2" fill="rgba(255,255,255,0.15)"/>
-            <circle cx="85%" cy="75%" r="3" fill="rgba(255,255,255,0.2)"/>
+          
+          {/* Triangle 1 */}
+          <g className="shape-group shape-group-2">
+            <path d="M 75% 25% L 85% 40% L 70% 35% Z" stroke="rgba(255,255,255,0.1)" strokeWidth="1" fill="none"/>
+            <circle cx="75%" cy="25%" r="1.5" fill="rgba(255,255,255,0.18)"/>
+            <circle cx="85%" cy="40%" r="1" fill="rgba(255,255,255,0.12)"/>
+            <circle cx="70%" cy="35%" r="1" fill="rgba(255,255,255,0.12)"/>
           </g>
-          <g className="line-group line-group-3">
-            <line x1="10%" y1="30%" x2="30%" y2="60%" stroke="rgba(255,255,255,0.06)" strokeWidth="1"/>
-            <circle cx="10%" cy="30%" r="2" fill="rgba(255,255,255,0.1)"/>
-            <circle cx="30%" cy="60%" r="2" fill="rgba(255,255,255,0.1)"/>
+          
+          {/* L-Shape 2 */}
+          <g className="shape-group shape-group-3">
+            <path d="M 85% 65% L 85% 75% L 75% 75%" stroke="rgba(255,255,255,0.08)" strokeWidth="1" fill="none"/>
+            <circle cx="85%" cy="65%" r="1.5" fill="rgba(255,255,255,0.15)"/>
+            <circle cx="75%" cy="75%" r="2" fill="rgba(255,255,255,0.2)"/>
           </g>
-          <g className="line-group line-group-4">
-            <line x1="60%" y1="70%" x2="90%" y2="30%" stroke="rgba(255,255,255,0.1)" strokeWidth="1"/>
-            <circle cx="60%" cy="70%" r="2" fill="rgba(255,255,255,0.15)"/>
-            <circle cx="90%" cy="30%" r="3" fill="rgba(255,255,255,0.2)"/>
+          
+          {/* Triangle 2 */}
+          <g className="shape-group shape-group-4">
+            <path d="M 20% 20% L 30% 15% L 25% 30% Z" stroke="rgba(255,255,255,0.09)" strokeWidth="1" fill="none"/>
+            <circle cx="20%" cy="20%" r="1" fill="rgba(255,255,255,0.12)"/>
+            <circle cx="30%" cy="15%" r="1.5" fill="rgba(255,255,255,0.16)"/>
+            <circle cx="25%" cy="30%" r="1" fill="rgba(255,255,255,0.12)"/>
           </g>
-          <g className="line-group line-group-5">
-            <line x1="5%" y1="60%" x2="25%" y2="10%" stroke="rgba(255,255,255,0.05)" strokeWidth="1"/>
-            <circle cx="5%" cy="60%" r="1.5" fill="rgba(255,255,255,0.1)"/>
-            <circle cx="25%" cy="10%" r="2" fill="rgba(255,255,255,0.12)"/>
+          
+          {/* L-Shape 3 */}
+          <g className="shape-group shape-group-5">
+            <path d="M 50% 80% L 60% 80% L 60% 65%" stroke="rgba(255,255,255,0.07)" strokeWidth="1" fill="none"/>
+            <circle cx="50%" cy="80%" r="1" fill="rgba(255,255,255,0.1)"/>
+            <circle cx="60%" cy="65%" r="1.5" fill="rgba(255,255,255,0.14)"/>
+          </g>
+          
+          {/* Triangle 3 */}
+          <g className="shape-group shape-group-6">
+            <path d="M 5% 40% L 12% 45% L 8% 30% Z" stroke="rgba(255,255,255,0.06)" strokeWidth="1" fill="none"/>
+            <circle cx="5%" cy="40%" r="1" fill="rgba(255,255,255,0.1)"/>
+            <circle cx="12%" cy="45%" r="1" fill="rgba(255,255,255,0.1)"/>
+            <circle cx="8%" cy="30%" r="1.5" fill="rgba(255,255,255,0.13)"/>
           </g>
         </svg>
       </div>
