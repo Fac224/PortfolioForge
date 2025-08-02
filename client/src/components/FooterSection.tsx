@@ -2,17 +2,27 @@ export default function FooterSection() {
   return (
     <footer className="footer-section bg-dark-solid text-white relative overflow-hidden">
       {/* Animated Geometric Lines */}
-      <div className="simple-lines absolute inset-0">
-        <div className="moving-line line-1"></div>
-        <div className="moving-line line-2"></div>
-        <div className="moving-line line-3"></div>
-        <div className="moving-line line-4"></div>
-        <div className="moving-line line-5"></div>
-        <div className="moving-line line-6"></div>
-        <div className="moving-dot dot-1"></div>
-        <div className="moving-dot dot-2"></div>
-        <div className="moving-dot dot-3"></div>
-        <div className="moving-dot dot-4"></div>
+      <div className="animated-lines absolute inset-0">
+        <div className="line-with-dots line-path-1">
+          <div className="line-segment"></div>
+          <div className="dot start-dot"></div>
+          <div className="dot end-dot"></div>
+        </div>
+        <div className="line-with-dots line-path-2">
+          <div className="line-segment"></div>
+          <div className="dot start-dot"></div>
+          <div className="dot end-dot"></div>
+        </div>
+        <div className="line-with-dots line-path-3">
+          <div className="line-segment"></div>
+          <div className="dot start-dot"></div>
+          <div className="dot end-dot"></div>
+        </div>
+        <div className="line-with-dots line-path-4">
+          <div className="line-segment"></div>
+          <div className="dot start-dot"></div>
+          <div className="dot end-dot"></div>
+        </div>
       </div>
       
       <div className="container mx-auto px-4 text-center relative z-10">
