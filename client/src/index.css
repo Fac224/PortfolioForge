@@ -450,28 +450,28 @@
 
 .line-segment {
   position: absolute;
-  background: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.25);
   width: 60px;
-  height: 2px;
+  height: 1.5px;
   transform-origin: left center;
 }
 
 .dot {
   position: absolute;
-  width: 6px;
-  height: 6px;
-  background: rgba(255, 255, 255, 0.6);
+  width: 4px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.35);
   border-radius: 50%;
 }
 
 .start-dot {
-  left: -3px;
-  top: -2px;
+  left: -2px;
+  top: -1.25px;
 }
 
 .end-dot {
-  right: -63px;
-  top: -2px;
+  right: -62px;
+  top: -1.25px;
 }
 
 /* Path 1: Top-left to bottom-right diagonal movement */
@@ -500,6 +500,27 @@
   top: 50%;
   left: 50%;
   animation-delay: -9s;
+}
+
+/* Path 5: Mid-right area */
+.line-path-5 {
+  top: 40%;
+  right: 25%;
+  animation-delay: -2s;
+}
+
+/* Path 6: Bottom-center area */
+.line-path-6 {
+  bottom: 20%;
+  left: 45%;
+  animation-delay: -5s;
+}
+
+/* Path 7: Top-center area */
+.line-path-7 {
+  top: 15%;
+  left: 35%;
+  animation-delay: -7s;
 }
 
 @keyframes movePath {
@@ -540,6 +561,18 @@
 
 .line-path-4 {
   animation-name: circularPath;
+}
+
+.line-path-5 {
+  animation-name: wavePath;
+}
+
+.line-path-6 {
+  animation-name: spiralPath;
+}
+
+.line-path-7 {
+  animation-name: zigzagPath;
 }
 
 @keyframes diagonalPath {
@@ -614,23 +647,92 @@
 @keyframes circularPath {
   0% { 
     transform: translate(0px, 0px) rotate(0deg) scaleX(1);
-    opacity: 0.4;
+    opacity: 0.3;
   }
   25% { 
     transform: translate(35px, -35px) rotate(90deg) scaleX(1.2);
-    opacity: 0.6;
+    opacity: 0.4;
   }
   50% { 
     transform: translate(0px, -50px) rotate(180deg) scaleX(0.8);
-    opacity: 0.7;
+    opacity: 0.5;
   }
   75% { 
     transform: translate(-35px, -35px) rotate(270deg) scaleX(1.1);
-    opacity: 0.5;
+    opacity: 0.35;
   }
   100% { 
     transform: translate(0px, 0px) rotate(360deg) scaleX(1);
+    opacity: 0.3;
+  }
+}
+
+@keyframes wavePath {
+  0% { 
+    transform: translate(0px, 0px) rotate(15deg) scaleX(1);
+    opacity: 0.25;
+  }
+  25% { 
+    transform: translate(-30px, 25px) rotate(75deg) scaleX(1.1);
     opacity: 0.4;
+  }
+  50% { 
+    transform: translate(-45px, -15px) rotate(135deg) scaleX(0.9);
+    opacity: 0.45;
+  }
+  75% { 
+    transform: translate(-20px, -40px) rotate(195deg) scaleX(1.2);
+    opacity: 0.3;
+  }
+  100% { 
+    transform: translate(0px, 0px) rotate(255deg) scaleX(1);
+    opacity: 0.25;
+  }
+}
+
+@keyframes spiralPath {
+  0% { 
+    transform: translate(0px, 0px) rotate(30deg) scaleX(1);
+    opacity: 0.3;
+  }
+  25% { 
+    transform: translate(20px, -30px) rotate(120deg) scaleX(0.8);
+    opacity: 0.45;
+  }
+  50% { 
+    transform: translate(-25px, -20px) rotate(210deg) scaleX(1.3);
+    opacity: 0.5;
+  }
+  75% { 
+    transform: translate(-35px, 25px) rotate(300deg) scaleX(0.7);
+    opacity: 0.35;
+  }
+  100% { 
+    transform: translate(0px, 0px) rotate(390deg) scaleX(1);
+    opacity: 0.3;
+  }
+}
+
+@keyframes zigzagPath {
+  0% { 
+    transform: translate(0px, 0px) rotate(-15deg) scaleX(1);
+    opacity: 0.25;
+  }
+  25% { 
+    transform: translate(45px, 20px) rotate(45deg) scaleX(1.1);
+    opacity: 0.4;
+  }
+  50% { 
+    transform: translate(20px, -35px) rotate(105deg) scaleX(0.9);
+    opacity: 0.45;
+  }
+  75% { 
+    transform: translate(-30px, -10px) rotate(165deg) scaleX(1.2);
+    opacity: 0.3;
+  }
+  100% { 
+    transform: translate(0px, 0px) rotate(225deg) scaleX(1);
+    opacity: 0.25;
   }
 }
 

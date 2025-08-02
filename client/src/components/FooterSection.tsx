@@ -23,12 +23,27 @@ export default function FooterSection() {
           <div className="dot start-dot"></div>
           <div className="dot end-dot"></div>
         </div>
+        <div className="line-with-dots line-path-5">
+          <div className="line-segment"></div>
+          <div className="dot start-dot"></div>
+          <div className="dot end-dot"></div>
+        </div>
+        <div className="line-with-dots line-path-6">
+          <div className="line-segment"></div>
+          <div className="dot start-dot"></div>
+          <div className="dot end-dot"></div>
+        </div>
+        <div className="line-with-dots line-path-7">
+          <div className="line-segment"></div>
+          <div className="dot start-dot"></div>
+          <div className="dot end-dot"></div>
+        </div>
       </div>
       
       <div className="container mx-auto px-4 text-center relative z-10">
         <div className="py-16">
           <h2 className="footer-title text-white mb-6">Felix Chong</h2>
-          <p className="footer-subtitle text-gray-300 mb-8 max-w-2xl mx-auto">
+          <p className="footer-subtitle text-gray-300 mb-8 max-w-2xl mx-auto text-sm">
             Thanks for visiting my website. Drop me a note if you want to reach me!
           </p>
           <p className="footer-tech text-gray-400 mb-10">
