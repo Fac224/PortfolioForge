@@ -454,6 +454,21 @@
   width: 60px;
   height: 1.5px;
   transform-origin: left center;
+  transition: all 0.3s ease;
+}
+
+.line-segment::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.25);
+  opacity: 0;
+  transition: opacity 0.3s ease;
 }
 
 .dot {
@@ -523,6 +538,13 @@
   animation-delay: -7s;
 }
 
+/* Path 8: Bottom-right area */
+.line-path-8 {
+  bottom: 15%;
+  right: 10%;
+  animation-delay: -1s;
+}
+
 @keyframes movePath {
   0% { 
     transform: translate(0px, 0px) rotate(0deg);
@@ -575,27 +597,70 @@
   animation-name: zigzagPath;
 }
 
+.line-path-8 {
+  animation-name: morphingPath;
+}
+
 @keyframes diagonalPath {
   0% { 
     transform: translate(0px, 0px) rotate(0deg) scaleX(1);
-    opacity: 0.4;
+    opacity: 0.3;
   }
   25% { 
     transform: translate(50px, -20px) rotate(45deg) scaleX(1.2);
-    opacity: 0.6;
+    opacity: 0.4;
   }
   50% { 
     transform: translate(30px, 50px) rotate(90deg) scaleX(0.8);
-    opacity: 0.7;
+    opacity: 0.5;
   }
   75% { 
     transform: translate(-40px, 30px) rotate(135deg) scaleX(1.1);
-    opacity: 0.5;
+    opacity: 0.35;
   }
   100% { 
     transform: translate(0px, 0px) rotate(180deg) scaleX(1);
-    opacity: 0.4;
+    opacity: 0.3;
   }
+}
+
+.line-path-1 .line-segment {
+  animation: morphLine1 12s ease-in-out infinite;
+}
+
+.line-path-2 .line-segment {
+  animation: morphLine2 12s ease-in-out infinite;
+  animation-delay: -3s;
+}
+
+.line-path-3 .line-segment {
+  animation: morphLine3 12s ease-in-out infinite;
+  animation-delay: -6s;
+}
+
+.line-path-4 .line-segment {
+  animation: morphLine4 12s ease-in-out infinite;
+  animation-delay: -9s;
+}
+
+.line-path-5 .line-segment {
+  animation: morphLine5 12s ease-in-out infinite;
+  animation-delay: -2s;
+}
+
+.line-path-6 .line-segment {
+  animation: morphLine6 12s ease-in-out infinite;
+  animation-delay: -5s;
+}
+
+.line-path-7 .line-segment {
+  animation: morphLine7 12s ease-in-out infinite;
+  animation-delay: -7s;
+}
+
+.line-path-8 .line-segment {
+  animation: morphLine8 12s ease-in-out infinite;
+  animation-delay: -1s;
 }
 
 @keyframes horizontalPath {
@@ -733,6 +798,129 @@
   100% { 
     transform: translate(0px, 0px) rotate(225deg) scaleX(1);
     opacity: 0.25;
+  }
+}
+
+@keyframes morphingPath {
+  0% { 
+    transform: translate(0px, 0px) rotate(0deg) scaleX(1);
+    opacity: 0.3;
+  }
+  25% { 
+    transform: translate(-35px, -25px) rotate(-60deg) scaleX(1.1);
+    opacity: 0.4;
+  }
+  50% { 
+    transform: translate(-20px, 30px) rotate(-120deg) scaleX(0.9);
+    opacity: 0.45;
+  }
+  75% { 
+    transform: translate(25px, 15px) rotate(-180deg) scaleX(1.2);
+    opacity: 0.35;
+  }
+  100% { 
+    transform: translate(0px, 0px) rotate(-240deg) scaleX(1);
+    opacity: 0.3;
+  }
+}
+
+/* Morphing animations for line segments */
+@keyframes morphLine1 {
+  0%, 100% { 
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+  33% { 
+    clip-path: polygon(0% 100%, 50% 0%, 100% 100%, 0% 100%);
+  }
+  66% { 
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+}
+
+@keyframes morphLine2 {
+  0%, 100% { 
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+  25% { 
+    clip-path: polygon(50% 0%, 100% 100%, 0% 100%, 0% 100%);
+  }
+  75% { 
+    clip-path: polygon(0% 0%, 100% 0%, 50% 100%, 0% 100%);
+  }
+}
+
+@keyframes morphLine3 {
+  0%, 100% { 
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+  40% { 
+    clip-path: polygon(0% 0%, 100% 50%, 100% 100%, 0% 50%);
+  }
+  80% { 
+    clip-path: polygon(0% 50%, 100% 0%, 100% 50%, 0% 100%);
+  }
+}
+
+@keyframes morphLine4 {
+  0%, 100% { 
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+  30% { 
+    clip-path: polygon(25% 0%, 75% 0%, 100% 100%, 0% 100%);
+  }
+  60% { 
+    clip-path: polygon(0% 0%, 100% 0%, 75% 100%, 25% 100%);
+  }
+}
+
+@keyframes morphLine5 {
+  0%, 100% { 
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+  35% { 
+    clip-path: polygon(0% 0%, 60% 0%, 80% 100%, 0% 100%);
+  }
+  70% { 
+    clip-path: polygon(20% 0%, 100% 0%, 100% 100%, 40% 100%);
+  }
+}
+
+@keyframes morphLine6 {
+  0%, 100% { 
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+  50% { 
+    clip-path: polygon(0% 50%, 50% 0%, 100% 50%, 50% 100%);
+  }
+}
+
+@keyframes morphLine7 {
+  0%, 100% { 
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+  25% { 
+    clip-path: polygon(0% 0%, 70% 0%, 100% 100%, 30% 100%);
+  }
+  75% { 
+    clip-path: polygon(30% 0%, 100% 0%, 70% 100%, 0% 100%);
+  }
+}
+
+@keyframes morphLine8 {
+  0%, 100% { 
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+  20% { 
+    clip-path: polygon(0% 100%, 50% 0%, 100% 100%, 0% 100%);
+  }
+  40% { 
+    clip-path: polygon(0% 0%, 100% 0%, 50% 100%, 0% 100%);
+  }
+  60% { 
+    clip-path: polygon(50% 0%, 100% 100%, 0% 100%, 0% 0%);
+  }
+  80% { 
+    clip-path: polygon(0% 0%, 50% 0%, 100% 100%, 0% 100%);
   }
 }
 

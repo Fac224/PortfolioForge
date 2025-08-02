@@ -38,6 +38,11 @@ export default function FooterSection() {
           <div className="dot start-dot"></div>
           <div className="dot end-dot"></div>
         </div>
+        <div className="line-with-dots line-path-8">
+          <div className="line-segment"></div>
+          <div className="dot start-dot"></div>
+          <div className="dot end-dot"></div>
+        </div>
       </div>
       
       <div className="container mx-auto px-4 text-center relative z-10">
