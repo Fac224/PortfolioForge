@@ -72,10 +72,10 @@ export default function AboutSection() {
               <div className="mt-4 space-y-4">
                 <a href="https://calendly.com/your-calendar" className="btn-primary" target="_blank" rel="noopener noreferrer">Book time with me</a>
                 <div>
-                  <a href="https://www.linkedin.com/in/yourprofile/" className="btn-primary" target="_blank" rel="noopener noreferrer">View LinkedIn</a>
+                  <a href="https://www.linkedin.com/in/felix-chong-469b04362/" className="btn-primary" target="_blank" rel="noopener noreferrer">View LinkedIn</a>
                 </div>
                 <div>
-                  <a href="#resume" className="btn-primary">View Resume</a>
+                  <a href="https://docs.google.com/document/d/1STgy9P_v1zjw4YMacjY434Xk0bDqCdM13xhcQGvIsk8/edit?usp=sharing" className="btn-primary" target="_blank" rel="noopener noreferrer">View Resume</a>
                 </div>
               </div>
             </div>
