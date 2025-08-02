@@ -1,9 +1,9 @@
 export default function ServicesSection() {
   const services = [
     {
-      icon: 'fas fa-laptop-code',
-      title: 'Full-Stack Development',
-      description: 'End-to-end web application development using modern technologies and best practices.',
+      icon: 'fas fa-code',
+      title: 'Programming Experience',
+      description: 'Extensive experience in multiple programming languages and modern development frameworks.',
       delay: 0
     },
     {
@@ -13,10 +13,28 @@ export default function ServicesSection() {
       delay: 100
     },
     {
-      icon: 'fas fa-cogs',
-      title: 'System Architecture',
-      description: 'Scalable system design, microservices architecture, and cloud infrastructure planning.',
+      icon: 'fas fa-briefcase',
+      title: 'Business Management & Strategy',
+      description: 'Strategic business planning, operations management, and organizational development.',
       delay: 200
+    },
+    {
+      icon: 'fas fa-palette',
+      title: 'Product Design',
+      description: 'User-centered design, prototyping, and creating intuitive digital experiences.',
+      delay: 300
+    },
+    {
+      icon: 'fas fa-project-diagram',
+      title: 'Workflow Analysis',
+      description: 'Process optimization, workflow mapping, and efficiency improvement strategies.',
+      delay: 400
+    },
+    {
+      icon: 'fas fa-graduation-cap',
+      title: 'Learning',
+      description: 'Continuous learning mindset, adapting to new technologies and methodologies.',
+      delay: 500
     }
   ];
 
