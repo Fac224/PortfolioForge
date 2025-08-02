@@ -1,21 +1,21 @@
 export default function ServicesSection() {
   const services = [
     {
-      icon: 'fas fa-code',
-      title: 'Programming Experience',
-      description: 'Extensive experience in multiple programming languages and modern development frameworks.',
-      delay: 0
-    },
-    {
       icon: 'fas fa-rocket',
       title: 'Product Management',
       description: 'Strategic product planning, roadmap development, and cross-functional team leadership.',
-      delay: 100
+      delay: 0
     },
     {
       icon: 'fas fa-briefcase',
       title: 'Business Management & Strategy',
       description: 'Strategic business planning, operations management, and organizational development.',
+      delay: 100
+    },
+    {
+      icon: 'fas fa-code',
+      title: 'Programming Experience',
+      description: 'Extensive experience in multiple programming languages and modern development frameworks.',
       delay: 200
     },
     {
