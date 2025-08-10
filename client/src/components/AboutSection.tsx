@@ -65,9 +65,11 @@ export default function AboutSection() {
                 <span className="element"> {displayText}</span>
               </h6>
               <p className="text-muted justify-text">
-                Hi, I'm Felix Chong! I'm a passionate AI builder with extensive experience at the intersection of ethical innovation and real-world impact. I specialize in developing human-centered tools that translate cutting-edge AI into meaningful, trustworthy experiences.
+                Hi, I'm Felix Chong! I'm a passionate technologist and product strategist with a proven track record of transforming complex business challenges into innovative digital solutions. With over 5 years of experience spanning full-stack development, product management, and strategic consulting, I specialize in building scalable applications that deliver exceptional user experiences.
                 <br /><br />
-                I started my career with Pursuit's AI-Native program, having deepened that mission—refining my technical fluency, growing through community, and collaborating on bold solutions to tough social challenges. My expertise includes AI-powered development, real-time data processing, strategic product planning, and scalable architecture while maintaining an exceptional user experience. I believe in building with care, clarity, and responsibility, aiming to translate business requirements into technical solutions that create real value.
+                My professional journey includes leading cross-functional teams in developing enterprise-grade applications, implementing AI-powered solutions for Fortune 500 companies, and managing product roadmaps that have driven significant business growth. I've successfully delivered projects ranging from real-time data processing systems to comprehensive business management platforms, consistently focusing on solutions that create measurable impact.
+                <br /><br />
+                Currently, I'm expanding my expertise through Pursuit's AI-Native program, where I'm refining advanced AI development techniques and collaborating with industry leaders on cutting-edge solutions. My approach combines technical depth with strategic thinking—I believe in building with care, clarity, and responsibility, always aiming to translate complex business requirements into elegant technical solutions that drive real value.
               </p>
               <div className="mt-4 space-y-4">
                 <a href="https://calendly.com/your-calendar" className="btn-primary" target="_blank" rel="noopener noreferrer">Book time with me</a>
