@@ -50,7 +50,7 @@ export default function AboutSection() {
           <div className="lg:col-span-5 md:col-span-12">
             <div className="about-hero">
               <img 
-                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&w=500&h=600&fit=crop&crop=face" 
+                src="/images/felix-profile.png" 
                 className="img-fluid mx-auto d-block" 
                 alt="Professional work photo"
               />
