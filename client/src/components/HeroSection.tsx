@@ -3,7 +3,7 @@ export default function HeroSection() {
     <section 
       className="bg-home d-table w-full" 
       style={{
-        backgroundImage: "url('https://images.unsplash.com/photo-1501594907352-04cda38ebc29?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080')"
+        backgroundImage: "url('/images/empire-state-sunset.avif')"
       }} 
       id="home"
     >
