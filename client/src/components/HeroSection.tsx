@@ -15,7 +15,7 @@ export default function HeroSection() {
             <div className="title-heading">
               <div data-aos="fade" data-aos-delay="100" data-aos-duration="1500">
                 <img 
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=300&h=300&fit=crop&crop=face" 
+                  src="/images/felix-profile.png" 
                   className="img-fluid rounded-circle mx-auto" 
                   alt="Felix Chong Professional Photo"
                 />
