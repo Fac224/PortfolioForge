@@ -46,20 +46,19 @@ export default function AboutSection() {
   return (
     <section className="section pb-3" id="about">
       <div className="container mx-auto px-4">
-        <div className="grid lg:grid-cols-12 md:grid-cols-1 gap-8 items-center">
-          <div className="lg:col-span-5 md:col-span-12">
-            <div className="about-hero">
-              <img 
-                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&w=500&h=600&fit=crop&crop=face" 
-                className="img-fluid mx-auto d-block" 
-                alt="Professional work photo"
-              />
-            </div>
-          </div>
-
-          <div className="lg:col-span-7 md:col-span-12 mt-4 pt-2 mt-sm-0 pt-sm-0">
-            <div className="section-title mb-0 lg:ml-5 md:ml-3">
-              <h3 className="text-primary mb-3">Felix Chong</h3>
+        <div className="text-center mb-8">
+          <img 
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=300&h=300&fit=crop&crop=face" 
+            className="img-fluid rounded-circle mx-auto d-block mb-4" 
+            alt="Felix Chong Professional Photo"
+            style={{ width: '200px', height: '200px' }}
+          />
+          <h3 className="text-primary mb-3">Felix Chong</h3>
+        </div>
+        
+        <div className="grid lg:grid-cols-1 md:grid-cols-1 gap-8 items-center">
+          <div className="lg:col-span-12 md:col-span-12 mt-4 pt-2 mt-sm-0 pt-sm-0">
+            <div className="section-title mb-0 text-center">
               <h6 className="designation mb-3">
                 I am a 
                 <span className="element"> {displayText}</span>
