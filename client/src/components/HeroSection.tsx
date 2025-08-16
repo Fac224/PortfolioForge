@@ -9,6 +9,21 @@ export default function HeroSection() {
     >
       <div className="bg-overlay"></div>
       
+      {/* Top left name */}
+      <div className="absolute top-6 left-6 z-10">
+        <h2 className="text-white font-bold text-xl">Felix Chong</h2>
+      </div>
+      
+      {/* Navigation buttons above hero image */}
+      <div className="absolute top-20 left-1/2 transform -translate-x-1/2 z-10">
+        <div className="flex space-x-6">
+          <a className="nav-link text-white hover:text-yellow-400 transition-colors" href="#home">HOME</a>
+          <a className="nav-link text-white hover:text-yellow-400 transition-colors" href="#services">SERVICES</a>
+          <a className="nav-link text-white hover:text-yellow-400 transition-colors" href="#expertise">EXPERTISE</a>
+          <a className="nav-link text-white hover:text-yellow-400 transition-colors" href="#contact">CONTACT</a>
+        </div>
+      </div>
+      
       <div className="container mx-auto px-4">
         <div className="flex justify-center items-center min-h-screen">
           <div className="text-center">
