@@ -23,7 +23,7 @@ export default function HeroSection() {
       <div className="bg-overlay"></div>
       
       {/* Top navigation bar with name and buttons */}
-      <div className={`fixed top-4 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-white border-b-2 border-white' : ''}`}>
+      <div className={`fixed left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'top-0 bg-white border-b-2 border-white' : 'top-4'}`}>
         <div className="container mx-auto px-6 py-2">
           <div className="flex items-center justify-between">
             {/* Felix Chong name */}
