@@ -3,6 +3,7 @@ const firstNeedsImage = "/images/first-needs-project.png";
 const easyParkImage = "/images/easypark-project.png";
 const eyeViewImage = "/images/eyeview-project.png";
 const fundsRusImage = "/images/fundsrus-project.png";
+const safeStreamImage = "/images/safestream-project.png";
 
 export default function ResumeSection() {
   return (
@@ -17,7 +18,7 @@ export default function ResumeSection() {
           </div>
         </div>
 
-        <div className="grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1 gap-8 mt-12">
+        <div className="grid lg:grid-cols-5 md:grid-cols-2 sm:grid-cols-1 gap-6 mt-12">
           <div className="col-span-1 mt-4 pt-2">
             <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="0">
               <div className="contact-item">
@@ -98,6 +99,28 @@ export default function ResumeSection() {
                   <span className="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded">Database</span>
                   <span className="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded">Analytics</span>
                   <span className="px-2 py-1 bg-yellow-100 text-yellow-800 text-xs rounded">Real-time Data</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-span-1 mt-4 pt-2">
+            <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="400">
+              <div className="contact-item">
+                <div className="project-image mb-4">
+                  <img 
+                    src={safeStreamImage} 
+                    alt="SafeStream AI YouTube Video Safety Analyzer" 
+                    className="w-full h-48 object-cover rounded-lg"
+                  />
+                </div>
+                <h6 className="font-semibold mb-3 text-lg">SafeStream AI</h6>
+                <p className="text-muted mb-4">A YouTube video safety analyzer that evaluates content for age appropriateness, emotional tone, educational value, and red flags. Helps parents ensure their children consume safe and appropriate video content.</p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  <span className="px-2 py-1 bg-red-100 text-red-800 text-xs rounded">AI Safety</span>
+                  <span className="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded">Content Analysis</span>
+                  <span className="px-2 py-1 bg-green-100 text-green-800 text-xs rounded">Parental Control</span>
+                  <span className="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded">YouTube API</span>
                 </div>
               </div>
             </div>
