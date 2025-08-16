@@ -48,10 +48,10 @@ export default function AboutSection() {
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-12 md:grid-cols-1 gap-8 items-center">
           <div className="lg:col-span-5 md:col-span-12">
-            <div className="about-hero">
+            <div className="about-hero flex justify-center">
               <img 
                 src="/images/felix-profile.png" 
-                className="img-fluid mx-auto d-block" 
+                className="w-80 h-80 object-cover rounded-2xl border-8 border-gray-200 shadow-lg" 
                 alt="Professional work photo"
               />
             </div>

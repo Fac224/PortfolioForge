@@ -61,7 +61,7 @@ export default function HeroSection() {
               <div data-aos="fade" data-aos-delay="100" data-aos-duration="1500">
                 <img 
                   src="/images/felix-profile.png" 
-                  className="img-fluid rounded-circle mx-auto" 
+                  className="img-fluid rounded-circle mx-auto border-4 border-white" 
                   alt="Felix Chong Professional Photo"
                 />
               </div>
