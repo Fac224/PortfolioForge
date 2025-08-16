@@ -548,10 +548,10 @@
   animation-delay: -1s;
 }
 
-/* Path 9: Middle-right area to fill gap */
+/* Path 9: Bottom middle-right area */
 .line-path-9 {
-  top: 35%;
-  right: 30%;
+  bottom: 25%;
+  right: 35%;
   animation-delay: -4.5s;
 }
 
