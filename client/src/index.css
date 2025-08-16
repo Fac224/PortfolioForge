@@ -448,7 +448,7 @@
 
 .line-with-dots {
   position: absolute;
-  animation: movePath 12s ease-in-out infinite;
+  animation: movePath 8s ease-in-out infinite;
 }
 
 .line-segment {
@@ -628,42 +628,42 @@
 }
 
 .line-path-1 .line-segment {
-  animation: morphLine1 12s ease-in-out infinite;
+  animation: morphLine1 8s ease-in-out infinite;
 }
 
 .line-path-2 .line-segment {
-  animation: morphLine2 12s ease-in-out infinite;
-  animation-delay: -3s;
-}
-
-.line-path-3 .line-segment {
-  animation: morphLine3 12s ease-in-out infinite;
-  animation-delay: -6s;
-}
-
-.line-path-4 .line-segment {
-  animation: morphLine4 12s ease-in-out infinite;
-  animation-delay: -9s;
-}
-
-.line-path-5 .line-segment {
-  animation: morphLine5 12s ease-in-out infinite;
+  animation: morphLine2 8s ease-in-out infinite;
   animation-delay: -2s;
 }
 
+.line-path-3 .line-segment {
+  animation: morphLine3 8s ease-in-out infinite;
+  animation-delay: -4s;
+}
+
+.line-path-4 .line-segment {
+  animation: morphLine4 8s ease-in-out infinite;
+  animation-delay: -6s;
+}
+
+.line-path-5 .line-segment {
+  animation: morphLine5 8s ease-in-out infinite;
+  animation-delay: -1s;
+}
+
 .line-path-6 .line-segment {
-  animation: morphLine6 12s ease-in-out infinite;
-  animation-delay: -5s;
+  animation: morphLine6 8s ease-in-out infinite;
+  animation-delay: -3s;
 }
 
 .line-path-7 .line-segment {
-  animation: morphLine7 12s ease-in-out infinite;
-  animation-delay: -7s;
+  animation: morphLine7 8s ease-in-out infinite;
+  animation-delay: -5s;
 }
 
 .line-path-8 .line-segment {
-  animation: morphLine8 12s ease-in-out infinite;
-  animation-delay: -1s;
+  animation: morphLine8 8s ease-in-out infinite;
+  animation-delay: -0.5s;
 }
 
 @keyframes horizontalPath {
