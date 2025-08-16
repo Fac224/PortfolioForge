@@ -51,7 +51,7 @@ export default function AboutSection() {
             <div className="about-hero flex justify-center">
               <img 
                 src="/images/felix-profile.png" 
-                className="w-80 h-80 object-cover rounded-2xl border-8 border-white shadow-lg" 
+                className="w-80 h-80 object-cover rounded-2xl border-8 border-gray-200 shadow-lg" 
                 alt="Professional work photo"
               />
             </div>
