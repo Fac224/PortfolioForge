@@ -6,7 +6,6 @@ import SkillsSection from '../components/SkillsSection';
 import ServicesSection from '../components/ServicesSection';
 import ContactSection from '../components/ContactSection';
 import ResumeSection from '../components/ResumeSection';
-import NetworkingCardSection from '../components/NetworkingCardSection';
 import FooterSection from '../components/FooterSection';
 
 export default function Portfolio() {
@@ -74,7 +73,6 @@ export default function Portfolio() {
       <SkillsSection />
       <ServicesSection />
       <ResumeSection />
-      <NetworkingCardSection />
       <ContactSection />
       <FooterSection />
     </div>
