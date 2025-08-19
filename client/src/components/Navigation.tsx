@@ -42,7 +42,7 @@ export default function Navigation() {
                 </a>
               </li>
               <li>
-                <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/Fac224/PortfolioForge" target="_blank" rel="noopener noreferrer">
                   <i className="fab fa-github"></i>
                 </a>
               </li>
