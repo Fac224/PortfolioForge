@@ -4,6 +4,7 @@ const easyParkImage = "/images/easypark-project.png";
 const eyeViewImage = "/images/eyeview-project.png";
 const fundsRusImage = "/images/fundsrus-project.png";
 const safeStreamImage = "/images/safestream-project.png";
+const chimeBotImage = "/images/chimebot-project.png";
 
 export default function ResumeSection() {
   return (
@@ -18,7 +19,7 @@ export default function ResumeSection() {
           </div>
         </div>
 
-        <div className="grid lg:grid-cols-5 md:grid-cols-2 sm:grid-cols-1 gap-6 mt-12">
+        <div className="grid lg:grid-cols-6 md:grid-cols-2 sm:grid-cols-1 gap-6 mt-12">
           <div className="col-span-1 mt-4 pt-2">
             <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="0">
               <div className="contact-item">
@@ -121,6 +122,28 @@ export default function ResumeSection() {
                   <span className="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded">Content Analysis</span>
                   <span className="px-2 py-1 bg-green-100 text-green-800 text-xs rounded">Parental Control</span>
                   <span className="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded">YouTube API</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-span-1 mt-4 pt-2">
+            <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="500">
+              <div className="contact-item">
+                <div className="project-image mb-4">
+                  <img 
+                    src={chimeBotImage} 
+                    alt="ChimeBot Sentiment Analysis Dashboard" 
+                    className="w-full h-48 object-cover rounded-lg"
+                  />
+                </div>
+                <h6 className="font-semibold mb-3 text-lg">ChimeBot</h6>
+                <p className="text-muted mb-4">An intelligent sentiment analysis dashboard that provides real-time customer feedback monitoring for the Pursuit Fellowship program. Features automated sentiment tracking, issue identification, voice-of-customer insights, operational impact metrics, and predictive forecasting to enhance program effectiveness and student satisfaction.</p>
+                <div className="flex flex-wrap gap-2 mb-4">
+                  <span className="px-2 py-1 bg-blue-100 text-blue-800 text-xs rounded">Sentiment Analysis</span>
+                  <span className="px-2 py-1 bg-green-100 text-green-800 text-xs rounded">Real-time Monitoring</span>
+                  <span className="px-2 py-1 bg-purple-100 text-purple-800 text-xs rounded">Predictive Analytics</span>
+                  <span className="px-2 py-1 bg-yellow-100 text-yellow-800 text-xs rounded">Dashboard</span>
                 </div>
               </div>
             </div>
