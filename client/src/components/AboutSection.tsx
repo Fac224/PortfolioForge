@@ -75,7 +75,7 @@ export default function AboutSection() {
                   <a href="https://www.linkedin.com/in/felix-chong-469b04362/" className="btn-primary" target="_blank" rel="noopener noreferrer">View LinkedIn</a>
                 </div>
                 <div>
-                  <a href="https://screenshot-2025-08-01-at-8-09-02-pm.tiiny.site" className="btn-primary" target="_blank" rel="noopener noreferrer">View Resume</a>
+                  <a href="https://emerald-beverley-42.tiiny.site/Screenshot-2025-09-06-at-2-09-50-PM.png" className="btn-primary" target="_blank" rel="noopener noreferrer">View Resume</a>
                 </div>
               </div>
             </div>

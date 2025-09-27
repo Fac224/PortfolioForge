@@ -35,7 +35,7 @@ export default function HeroSection() {
               <a className={`nav-link hover:text-yellow-400 transition-colors text-sm ${isScrolled ? 'text-black' : 'text-white'}`} href="#services">SERVICES</a>
               <a className={`nav-link hover:text-yellow-400 transition-colors text-sm ${isScrolled ? 'text-black' : 'text-white'}`} href="#resume">EXPERTISE</a>
               <a className={`nav-link hover:text-yellow-400 transition-colors text-sm ${isScrolled ? 'text-black' : 'text-white'}`} href="#contact">CONTACT</a>
-              <a className={`nav-link hover:text-yellow-400 transition-colors text-sm ${isScrolled ? 'text-black' : 'text-white'}`} href="https://screenshot-2025-08-01-at-8-09-02-pm.tiiny.site" target="_blank" rel="noopener noreferrer">RESUME</a>
+              <a className={`nav-link hover:text-yellow-400 transition-colors text-sm ${isScrolled ? 'text-black' : 'text-white'}`} href="https://emerald-beverley-42.tiiny.site/Screenshot-2025-09-06-at-2-09-50-PM.png" target="_blank" rel="noopener noreferrer">RESUME</a>
             </div>
             
             {/* Social buttons */}
