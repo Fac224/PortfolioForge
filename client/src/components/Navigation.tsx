@@ -32,7 +32,7 @@ export default function Navigation() {
               <li><a className="nav-link" href="#services">Services</a></li>
               <li><a className="nav-link" href="#expertise">Expertise</a></li>
               <li><a className="nav-link" href="#contact">Contact</a></li>
-              <li><a className="nav-link" href="#resume">Resume</a></li>
+              <li><a className="nav-link" href="https://www.dropbox.com/scl/fi/9yiilb9jmzmg53dusnzys/Felix_Chong_Resume_1.pdf?rlkey=avj8gz4rk94asnad3ia04jchb&st=x2uj4kgq&dl=0" target="_blank" rel="noopener noreferrer">Resume</a></li>
             </ul>
 
             <ul className="social-icon">
